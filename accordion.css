@@ -1,0 +1,23 @@
+/* =========================================================
+   Squarespace 7.1 · Accordion block (FAQ sections)
+   Paste into Pages > Website Tools > Custom CSS
+   ========================================================= */
+
+
+/* 1. Bolder question titles */
+.accordion-item__title {
+  font-weight: 600;
+}
+
+
+/* 2. More breathing room in each answer */
+.accordion-item__description {
+  padding-bottom: 20px;
+  line-height: 1.7;
+}
+
+
+/* 3. Light dividers between questions */
+.accordion-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}

@@ -1,0 +1,25 @@
+/* =========================================================
+   Squarespace 7.1 · Page-specific tweaks
+   These go in ONE page's code injection, not in Custom CSS:
+   Page Settings > Advanced > Page Header Code Injection
+   Wrap them in <style> ... </style> when you paste them.
+   ========================================================= */
+
+
+/* 1. Hide the header on a single landing page */
+header#header {
+  display: none !important;
+}
+
+
+/* 2. Hide the footer on a single landing page */
+footer.sections {
+  display: none !important;
+}
+
+
+/* 3. Different background colour for this page only
+   Replace PAGE-COLOUR with your colour. */
+body {
+  background-color: PAGE-COLOUR;
+}

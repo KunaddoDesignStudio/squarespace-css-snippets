@@ -1,0 +1,50 @@
+/* =========================================================
+   Squarespace 7.1 · Buttons
+   Paste into Pages > Website Tools > Custom CSS
+   ========================================================= */
+
+
+/* 1. Pill-shaped primary buttons with a gentle hover lift */
+.sqs-button-element--primary {
+  border-radius: 999px !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sqs-button-element--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* 2. Outline style for secondary buttons
+   Replace BRAND-COLOUR with your colour, for example #4B5320. */
+.sqs-button-element--secondary {
+  background: transparent !important;
+  border: 2px solid BRAND-COLOUR !important;
+  color: BRAND-COLOUR !important;
+}
+
+.sqs-button-element--secondary:hover {
+  background: BRAND-COLOUR !important;
+  color: #ffffff !important;
+}
+
+
+/* 3. Full-width buttons on phones (easier to tap) */
+@media screen and (max-width: 767px) {
+  .sqs-block-button .sqs-block-button-element {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+/* 4. Respect visitors who turn off animations */
+@media (prefers-reduced-motion: reduce) {
+  .sqs-button-element--primary,
+  .sqs-button-element--primary:hover {
+    transition: none;
+    transform: none;
+  }
+}

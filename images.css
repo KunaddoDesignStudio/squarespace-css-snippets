@@ -1,0 +1,36 @@
+/* =========================================================
+   Squarespace 7.1 · Images
+   Paste into Pages > Website Tools > Custom CSS
+   ========================================================= */
+
+
+/* 1. Rounded corners on image blocks */
+.sqs-block-image .sqs-image-shape-container-element {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+
+/* 2. Soft shadow on image blocks */
+.sqs-block-image .sqs-image-shape-container-element {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* 3. Gentle zoom on hover (desktop only) */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .sqs-block-image .sqs-image-shape-container-element img {
+    transition: transform 0.5s ease;
+  }
+
+  .sqs-block-image .sqs-image-shape-container-element:hover img {
+    transform: scale(1.04);
+  }
+}
+
+
+/* 4. Apply any of the above to one image only
+   Replace BLOCK-ID with your block's ID (see README). */
+#BLOCK-ID .sqs-image-shape-container-element {
+  border-radius: 50%;
+}

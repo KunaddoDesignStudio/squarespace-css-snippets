@@ -1,0 +1,34 @@
+/* =========================================================
+   Squarespace 7.1 · Form blocks
+   Paste into Pages > Website Tools > Custom CSS
+   ========================================================= */
+
+
+/* 1. Cleaner, rounded form fields */
+.form-wrapper .field-element {
+  border-radius: 8px !important;
+  border: 1px solid rgba(0, 0, 0, 0.2) !important;
+  padding: 14px 16px !important;
+}
+
+
+/* 2. Clear focus state (helps keyboard users too)
+   Replace BRAND-COLOUR with your colour. */
+.form-wrapper .field-element:focus {
+  outline: 2px solid BRAND-COLOUR !important;
+  outline-offset: 2px;
+  border-color: BRAND-COLOUR !important;
+}
+
+
+/* 3. Full-width submit button */
+.form-wrapper button[type="submit"] {
+  width: 100%;
+  border-radius: 999px;
+}
+
+
+/* 4. More space between fields */
+.form-wrapper .form-item {
+  margin-bottom: 18px;
+}

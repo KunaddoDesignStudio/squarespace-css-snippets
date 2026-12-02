@@ -1,0 +1,66 @@
+/* =========================================================
+   Squarespace 7.1 · Mobile fixes
+   Paste into Pages > Website Tools > Custom CSS
+   ========================================================= */
+
+
+/* 1. Reduce section padding on phones
+   Large desktop padding often leaves big empty gaps on mobile. */
+@media screen and (max-width: 767px) {
+  .page-section .content-wrapper {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+}
+
+
+/* 2. Stop the page from scrolling sideways on phones
+   Usually caused by an element wider than the screen.
+   Note: if your header is set to "fixed", test this one carefully. */
+@media screen and (max-width: 767px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+}
+
+
+/* 3. Hide one block on mobile only
+   Replace BLOCK-ID with your block's ID (see README). */
+@media screen and (max-width: 767px) {
+  #BLOCK-ID {
+    display: none !important;
+  }
+}
+
+
+/* 4. Hide one block on desktop only (show it on phones) */
+@media screen and (min-width: 768px) {
+  #BLOCK-ID {
+    display: none !important;
+  }
+}
+
+
+/* 5. Smaller headings on phones
+   Stops long H1 and H2 headings from breaking into one word per line. */
+@media screen and (max-width: 767px) {
+  h1 {
+    font-size: 2.2rem !important;
+    line-height: 1.15 !important;
+  }
+
+  h2 {
+    font-size: 1.7rem !important;
+    line-height: 1.2 !important;
+  }
+}
+
+
+/* 6. Let long words and URLs wrap instead of overflowing */
+.sqs-block-html p,
+.sqs-block-html h1,
+.sqs-block-html h2,
+.sqs-block-html h3 {
+  overflow-wrap: break-word;
+}
