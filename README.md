@@ -2,7 +2,7 @@
 
 Ready-to-paste CSS for the fixes Squarespace clients ask for most: mobile spacing, buttons, navigation, images, forms, accordions and page-specific tweaks.
 
-Written for **Squarespace 7.1** and **Fluid Engine** by [Jeremiah Alagbe](https://github.com/contactkunaddotech-ctrl), Squarespace Circle Silver Partner, Kunaddo Design Studio.
+Written for **Squarespace 7.1** and **Fluid Engine** by [Jeremiah Alagbe](https://github.com/KunaddoDesignStudio), Squarespace Circle Silver Partner, Kunaddo Design Studio.
 
 ## How to use
 
